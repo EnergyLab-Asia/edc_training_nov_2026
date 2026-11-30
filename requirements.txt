@@ -1,4 +1,4 @@
-pypsa[excel]>=1.3
+pypsa[excel]==1.4.0
 highspy
 jupyterlab
 ipykernel
