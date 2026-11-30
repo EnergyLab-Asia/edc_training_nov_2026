@@ -2,7 +2,7 @@
 title: "EDC Training: Power System Modelling with PyPSA"
 author: Innovate for Impact
 copyright: "2026"
-logo: logos/03_innovate_for_impact.png
+logo: logos/sidebar_logos.png
 
 # The notebooks are exercises: show them as they are, do not run them during the build
 execute:
