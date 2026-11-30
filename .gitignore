@@ -5,6 +5,9 @@ outputs/
 # Participant working copies
 data/exercise_3_network.xlsx
 
+# Jupyter Book build
+_build/
+
 # Jupyter / Python
 .ipynb_checkpoints/
 __pycache__/

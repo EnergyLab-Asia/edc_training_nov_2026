@@ -1,0 +1,14 @@
+# Table of contents: https://jupyterbook.org/en/stable/structure/toc.html
+format: jb-book
+root: README
+parts:
+  - caption: Exercises
+    chapters:
+      - file: 00_preparation
+      - file: 01_getting_started_with_pypsa
+      - file: 02_build_a_pypsa_model
+      - file: 03_using_the_excel_io
+      - file: 04_hydro_model
+  - caption: Resources
+    chapters:
+      - file: 05_downloads

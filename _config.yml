@@ -1,0 +1,38 @@
+# Jupyter Book settings: https://jupyterbook.org/en/stable/customize/config.html
+title: "EDC Training: Power System Modelling with PyPSA"
+author: Innovate for Impact
+copyright: "2026"
+logo: logos/03_innovate_for_impact.png
+
+# The notebooks are exercises: show them as they are, do not run them during the build
+execute:
+  execute_notebooks: "off"
+
+only_build_toc_files: true
+exclude_patterns: [_build, .github, outputs, data, solutions, "logos/originals", "**.ipynb_checkpoints"]
+
+repository:
+  url: https://github.com/EnergyLab-Asia/edc_training_nov_2026
+  branch: main
+
+# The rocket button on each notebook page: open the notebook in Google Colab
+launch_buttons:
+  colab_url: "https://colab.research.google.com"
+  notebook_interface: "jupyterlab"
+
+html:
+  use_repository_button: true
+  use_issues_button: false
+  use_edit_page_button: false
+  home_page_in_navbar: true
+
+parse:
+  myst_enable_extensions:
+    - dollarmath
+    - html_image
+
+sphinx:
+  config:
+    html_show_copyright: true
+    myst_heading_anchors: 3
+    suppress_warnings: ["myst.header"]

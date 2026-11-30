@@ -12,20 +12,22 @@
 
 These hands-on JupyterLab notebooks teach power system modelling with [PyPSA](https://pypsa.org) (Python for Power System Analysis). They start with basic Python and end with a year-long hydro cascade model.
 
-> **New here?** Go to **[05 — Downloads](05_downloads.md)** and download the course pack, then follow [Setting up](#setting-up).
+> **Two ways to work:**
+> - **Online, nothing to install:** click an *Open in Colab* badge below (or the 🚀 rocket button on any notebook page of the [course website](https://energylab-asia.github.io/edc_training_nov_2026/)).
+> - **On your own computer:** download the course pack from **[05: Downloads](05_downloads.md)**, then follow [Setting up](#setting-up).
 
 ---
 
 ## Course contents
 
-| # | Material | What you will learn |
-|---|----------|---------------------|
-| 0 | [00_preparation.ipynb](00_preparation.ipynb) | Python basics: variables, collections, maths, loops, functions and curve fitting, using a coal plant heat-rate example. |
-| 1 | [01_getting_started_with_pypsa.ipynb](01_getting_started_with_pypsa.ipynb) | How a PyPSA network is organised: components, static and time-varying data, plotting, solving, and exporting to Excel. |
-| 2 | [02_build_a_pypsa_model.ipynb](02_build_a_pypsa_model.ipynb) | Build a network in code: snapshots, carriers, buses, generators, loads and a battery, then solve the model step by step. |
-| 3 | [03_using_the_excel_io.ipynb](03_using_the_excel_io.ipynb) | Build a model in the course Excel template, then load, solve and export it. |
-| 4 | [04_hydro_model.ipynb](04_hydro_model.ipynb) | A cascade of hydro plants with reservoirs, inflows and rule curves, modelled hour by hour for a year. |
-| 5 | [05_downloads.md](05_downloads.md) | Download links for the course pack and each data file. |
+| # | Material | Open | What you will learn |
+|---|----------|------|---------------------|
+| 0 | [00_preparation.ipynb](00_preparation.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EnergyLab-Asia/edc_training_nov_2026/blob/main/00_preparation.ipynb) | Python basics: variables, collections, maths, loops, functions and curve fitting, using a coal plant heat-rate example. |
+| 1 | [01_getting_started_with_pypsa.ipynb](01_getting_started_with_pypsa.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EnergyLab-Asia/edc_training_nov_2026/blob/main/01_getting_started_with_pypsa.ipynb) | How a PyPSA network is organised: components, static and time-varying data, plotting, solving, and exporting to Excel. |
+| 2 | [02_build_a_pypsa_model.ipynb](02_build_a_pypsa_model.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EnergyLab-Asia/edc_training_nov_2026/blob/main/02_build_a_pypsa_model.ipynb) | Build a network in code: snapshots, carriers, buses, generators, loads and a battery, then solve the model step by step. |
+| 3 | [03_using_the_excel_io.ipynb](03_using_the_excel_io.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EnergyLab-Asia/edc_training_nov_2026/blob/main/03_using_the_excel_io.ipynb) | Build a model in the course Excel template, then load, solve and export it. |
+| 4 | [04_hydro_model.ipynb](04_hydro_model.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EnergyLab-Asia/edc_training_nov_2026/blob/main/04_hydro_model.ipynb) | A cascade of hydro plants with reservoirs, inflows and rule curves, modelled hour by hour for a year. |
+| 5 | [05_downloads.md](05_downloads.md) | | Download links for the course pack and each data file. |
 
 ## Setting up
 
@@ -52,7 +54,7 @@ pip install -r requirements.txt
 jupyter lab
 ```
 
-JupyterLab opens in your browser. Open the notebooks in order, starting with `00_preparation.ipynb`, and run the **Set up** cell at the top of each one first.
+JupyterLab opens in your browser. Open the notebooks in order, starting with `00_preparation.ipynb`, and run the **Set up** cell at the top of each one first. Each notebook is an empty workspace for you to write code in as you follow the presenter.
 
 ### Solver
 
@@ -62,7 +64,8 @@ The notebooks use the free [HiGHS](https://highs.dev) solver (`solver_name='high
 
 ```
 edc_training_nov_2026/
-├── 00_preparation.ipynb … 04_hydro_model.ipynb   course notebooks
+├── 00_preparation.ipynb … 04_hydro_model.ipynb   workspace notebooks (one per exercise)
+├── solutions/                                    full worked notebooks for the presenter
 ├── 05_downloads.md                               download links
 ├── data/                                         input files used by the notebooks
 │   ├── blank_network.xlsx                        PyPSA Excel template (exercise 3)
@@ -71,7 +74,8 @@ edc_training_nov_2026/
 ├── outputs/                                      created when you run a notebook (not in Git)
 ├── logos/
 ├── environment.yml / requirements.txt            software to install
-└── .github/workflows/release.yml                 builds the downloadable course pack
+├── _config.yml, _toc.yml                         course website (Jupyter Book) settings
+└── .github/workflows/                            builds the website and the course pack
 ```
 
 Keep the notebooks and the `data/` folder together. The notebooks read files from `data/` and write results to `outputs/`.
