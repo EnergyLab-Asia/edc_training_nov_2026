@@ -1,0 +1,20 @@
+# Files written by the notebooks
+outputs/
+*-solved.xlsx
+
+# Participant working copies
+data/exercise_3_network.xlsx
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+
+# Excel lock files and OS clutter
+~$*.xlsx
+.DS_Store
+Thumbs.db
+
+# Solver logs
+*.log
+gurobi.lic

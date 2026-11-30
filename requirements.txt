@@ -1,0 +1,12 @@
+pypsa[excel]>=1.3
+highspy
+jupyterlab
+ipykernel
+pandas
+numpy
+scipy
+matplotlib
+plotly
+folium
+mapclassify
+openpyxl

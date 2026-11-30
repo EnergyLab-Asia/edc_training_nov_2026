@@ -1,0 +1,21 @@
+name: edc-pypsa
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - jupyterlab
+  - ipykernel
+  - pandas
+  - numpy
+  - scipy
+  - matplotlib
+  - plotly
+  - folium
+  - mapclassify
+  - cartopy
+  - openpyxl
+  - python-calamine
+  - highspy
+  - pip:
+      - pypsa[excel]>=1.3
