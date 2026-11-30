@@ -9,7 +9,7 @@ execute:
   execute_notebooks: "off"
 
 only_build_toc_files: true
-exclude_patterns: [_build, .github, outputs, data, solutions, "logos/originals", "**.ipynb_checkpoints"]
+exclude_patterns: [_build, .github, outputs, data, "logos/originals", "**.ipynb_checkpoints"]
 
 repository:
   url: https://github.com/EnergyLab-Asia/edc_training_nov_2026

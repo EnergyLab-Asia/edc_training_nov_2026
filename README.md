@@ -67,7 +67,7 @@ pip install -r requirements.txt
 jupyter lab
 ```
 
-JupyterLab opens in your browser. Open the notebooks in order, starting with `00_preparation.ipynb`, and run the **Set up** cell at the top of each one first. Each notebook is an empty workspace for you to write code in as you follow the presenter.
+JupyterLab opens in your browser. Open the notebooks in order, starting with `00_preparation.ipynb`, and run the **Set up** cell at the top of each one first.
 
 ### Solver
 
@@ -77,8 +77,7 @@ The notebooks use the free [HiGHS](https://highs.dev) solver (`solver_name='high
 
 ```
 edc_training_nov_2026/
-├── 00_preparation.ipynb … 04_hydro_model.ipynb   workspace notebooks (one per exercise)
-├── solutions/                                    full worked notebooks for the presenter
+├── 00_preparation.ipynb … 04_hydro_model.ipynb   course notebooks
 ├── 05_pypsa_kh_model.md                          exercise 5: PyPSA-KH model download
 ├── data/                                         input files used by the notebooks
 │   ├── blank_network.xlsx                        PyPSA Excel template (exercise 3)
