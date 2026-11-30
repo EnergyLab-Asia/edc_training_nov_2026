@@ -9,6 +9,4 @@ parts:
       - file: 02_build_a_pypsa_model
       - file: 03_using_the_excel_io
       - file: 04_hydro_model
-  - caption: Resources
-    chapters:
-      - file: 05_downloads
+      - file: 05_pypsa_kh_model

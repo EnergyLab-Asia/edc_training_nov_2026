@@ -1,5 +1,5 @@
 # Builds edc_training_materials.zip (notebooks + data + set-up files) and attaches it to a GitHub Release.
-# The download link in 05_downloads.md always points at the newest release:
+# The course pack link in README.md always points at the newest release:
 #   https://github.com/EnergyLab-Asia/edc_training_nov_2026/releases/latest/download/edc_training_materials.zip
 #
 # Trigger it by pushing a tag (git tag v1.0 && git push origin v1.0)
@@ -30,7 +30,7 @@ jobs:
         run: |
           PACK=edc_training_nov_2026
           mkdir -p "dist/$PACK/outputs"
-          cp *.ipynb README.md 05_downloads.md requirements.txt environment.yml "dist/$PACK/"
+          cp *.ipynb README.md 05_pypsa_kh_model.md requirements.txt environment.yml "dist/$PACK/"
           cp -r data logos "dist/$PACK/"
           rm -rf "dist/$PACK/logos/originals"
           cd dist && zip -r edc_training_materials.zip "$PACK"

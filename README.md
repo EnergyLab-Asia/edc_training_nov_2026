@@ -14,7 +14,7 @@ These hands-on JupyterLab notebooks teach power system modelling with [PyPSA](ht
 
 > **Two ways to work:**
 > - **Online, nothing to install:** click an *Open in Colab* badge below (or the 🚀 rocket button on any notebook page of the [course website](https://energylab-asia.github.io/edc_training_nov_2026/)).
-> - **On your own computer:** download the course pack from **[05: Downloads](05_downloads.md)**, then follow [Setting up](#setting-up).
+> - **On your own computer:** download the course pack (see [Getting the files](#getting-the-files)), then follow [Setting up](#setting-up).
 
 ---
 
@@ -27,7 +27,20 @@ These hands-on JupyterLab notebooks teach power system modelling with [PyPSA](ht
 | 2 | [02_build_a_pypsa_model.ipynb](02_build_a_pypsa_model.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EnergyLab-Asia/edc_training_nov_2026/blob/main/02_build_a_pypsa_model.ipynb) | Build a network in code: snapshots, carriers, buses, generators, loads and a battery, then solve the model step by step. |
 | 3 | [03_using_the_excel_io.ipynb](03_using_the_excel_io.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EnergyLab-Asia/edc_training_nov_2026/blob/main/03_using_the_excel_io.ipynb) | Build a model in the course Excel template, then load, solve and export it. |
 | 4 | [04_hydro_model.ipynb](04_hydro_model.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EnergyLab-Asia/edc_training_nov_2026/blob/main/04_hydro_model.ipynb) | A cascade of hydro plants with reservoirs, inflows and rule curves, modelled hour by hour for a year. |
-| 5 | [05_downloads.md](05_downloads.md) | | Download links for the course pack and each data file. |
+| 5 | [05_pypsa_kh_model.md](05_pypsa_kh_model.md) | | Download and run the PyPSA-KH model of Cambodia's power system. |
+
+## Getting the files
+
+**Course pack (recommended):** one ZIP with all the notebooks, data files and set-up files.
+[⬇️ Download edc_training_materials.zip](https://github.com/EnergyLab-Asia/edc_training_nov_2026/releases/latest/download/edc_training_materials.zip). Unzip it to a folder you can find easily, then follow [Setting up](#setting-up).
+
+**Single data files:** save them in the `data/` folder next to the notebooks. In Colab, the *Set up* cell downloads them for you.
+
+| Exercise | File |
+|----------|------|
+| 3 | [blank_network.xlsx](https://github.com/EnergyLab-Asia/edc_training_nov_2026/raw/main/data/blank_network.xlsx) (PyPSA Excel template) |
+| 3 | [exercise_3_excel_io_data.xlsx](https://github.com/EnergyLab-Asia/edc_training_nov_2026/raw/main/data/exercise_3_excel_io_data.xlsx) |
+| 4 | [exercise_4_hydro_cascade_data.xlsx](https://github.com/EnergyLab-Asia/edc_training_nov_2026/raw/main/data/exercise_4_hydro_cascade_data.xlsx) |
 
 ## Setting up
 
@@ -66,7 +79,7 @@ The notebooks use the free [HiGHS](https://highs.dev) solver (`solver_name='high
 edc_training_nov_2026/
 ├── 00_preparation.ipynb … 04_hydro_model.ipynb   workspace notebooks (one per exercise)
 ├── solutions/                                    full worked notebooks for the presenter
-├── 05_downloads.md                               download links
+├── 05_pypsa_kh_model.md                          exercise 5: PyPSA-KH model download
 ├── data/                                         input files used by the notebooks
 │   ├── blank_network.xlsx                        PyPSA Excel template (exercise 3)
 │   ├── exercise_3_excel_io_data.xlsx             data for exercise 3
