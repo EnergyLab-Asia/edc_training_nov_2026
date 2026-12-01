@@ -34,7 +34,7 @@ These hands-on JupyterLab notebooks teach power system modelling with [PyPSA](ht
 **Course pack (recommended):** one ZIP with all the notebooks, data files and set-up files.
 [⬇️ Download edc_training_materials.zip](https://github.com/EnergyLab-Asia/edc_training_nov_2026/releases/latest/download/edc_training_materials.zip). Unzip it to a folder you can find easily, then follow [Setting up](#setting-up).
 
-**Single data files:** save them in the `data/` folder next to the notebooks. In Colab, the *Set up* cell downloads them for you.
+**Single data files:** save them in the `data/` folder next to the notebooks. In Colab, the *Download the data files* cell downloads them for you.
 
 | Exercise | File |
 |----------|------|
@@ -67,7 +67,7 @@ pip install -r requirements.txt
 jupyter lab
 ```
 
-JupyterLab opens in your browser. Open the notebooks in order, starting with `00_preparation.ipynb`, and run the **Set up** cell at the top of each one first.
+JupyterLab opens in your browser. Open the notebooks in order, starting with `00_preparation.ipynb`, and run the **Prepare the environment** cells at the top of each one first.
 
 ### Solver
 

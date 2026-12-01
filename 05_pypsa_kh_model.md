@@ -1,14 +1,11 @@
-<p align="left">
-  <img src="logos/01_uk_international_development.png" alt="UK International Development" height="60">
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="logos/02_energylab.png" alt="EnergyLab" height="60">
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="logos/03_innovate_for_impact.png" alt="Innovate for Impact" height="60">
-</p>
+**Notebook Developer:**
+
+Priyesh Gosai 
+
+priyesh@innovateimpact.com
 
 # Exercise 5: PyPSA-KH Model
 
-**Developed by Innovate for Impact**
 
 In this exercise you download the PyPSA-KH model, a PyPSA model of Cambodia's power system, and run it on your own computer.
 
