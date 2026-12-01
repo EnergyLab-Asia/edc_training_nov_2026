@@ -1,9 +1,9 @@
 <p align="left">
-  <img src="logos/01_uk_international_development.png" alt="UK International Development" height="60">
+  <img src="https://raw.githubusercontent.com/EnergyLab-Asia/edc_training_nov_2026/main/logos/01_uk_international_development.png" alt="UK International Development" height="60">
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="logos/02_energylab.png" alt="EnergyLab" height="60">
+  <img src="https://raw.githubusercontent.com/EnergyLab-Asia/edc_training_nov_2026/main/logos/02_energylab.png" alt="EnergyLab" height="60">
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="logos/03_innovate_for_impact.png" alt="Innovate for Impact" height="60">
+  <img src="https://raw.githubusercontent.com/EnergyLab-Asia/edc_training_nov_2026/main/logos/03_innovate_for_impact.png" alt="Innovate for Impact" height="60">
 </p>
 
 # EDC Training, November 2026: Power System Modelling with PyPSA
