@@ -40,7 +40,9 @@ These hands-on JupyterLab notebooks teach power system modelling with [PyPSA](ht
 |----------|------|
 | 3 | [blank_network.xlsx](https://github.com/EnergyLab-Asia/edc_training_nov_2026/raw/main/data/blank_network.xlsx) (PyPSA Excel template) |
 | 3 | [exercise_3_excel_io_data.xlsx](https://github.com/EnergyLab-Asia/edc_training_nov_2026/raw/main/data/exercise_3_excel_io_data.xlsx) |
-| 4 | [exercise_4_hydro_cascade_data.xlsx](https://github.com/EnergyLab-Asia/edc_training_nov_2026/raw/main/data/exercise_4_hydro_cascade_data.xlsx) |
+| 4 | [exercise_4_hydro_system_inputs.xlsx](https://github.com/EnergyLab-Asia/edc_training_nov_2026/raw/main/data/exercise_4_hydro_system_inputs.xlsx) |
+| 4 | [exercise_4_network.xlsx](https://github.com/EnergyLab-Asia/edc_training_nov_2026/raw/main/data/exercise_4_network.xlsx) |
+| 4 | [exercise_4_diagram.html](https://github.com/EnergyLab-Asia/edc_training_nov_2026/raw/main/data/exercise_4_diagram.html) |
 
 ## Setting up
 
@@ -82,7 +84,9 @@ edc_training_nov_2026/
 ├── data/                                         input files used by the notebooks
 │   ├── blank_network.xlsx                        PyPSA Excel template (exercise 3)
 │   ├── exercise_3_excel_io_data.xlsx             data for exercise 3
-│   └── exercise_4_hydro_cascade_data.xlsx        data for exercise 4
+│   ├── exercise_4_hydro_system_inputs.xlsx       data for exercise 4
+│   ├── exercise_4_network.xlsx                   model file for exercise 4
+│   └── exercise_4_diagram.html                   system diagram for exercise 4
 ├── outputs/                                      created when you run a notebook (not in Git)
 ├── logos/
 ├── environment.yml / requirements.txt            software to install
