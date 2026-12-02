@@ -27,6 +27,7 @@ These hands-on JupyterLab notebooks teach power system modelling with [PyPSA](ht
 | 2 | [02_build_a_pypsa_model.ipynb](02_build_a_pypsa_model.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EnergyLab-Asia/edc_training_nov_2026/blob/main/02_build_a_pypsa_model.ipynb) | Build a network in code: snapshots, carriers, buses, generators, loads and a battery, then solve the model step by step. |
 | 3 | [03_using_the_excel_io.ipynb](03_using_the_excel_io.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EnergyLab-Asia/edc_training_nov_2026/blob/main/03_using_the_excel_io.ipynb) | Build a model in the course Excel template, then load, solve and export it. |
 | 4 | [04_hydro_model.ipynb](04_hydro_model.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EnergyLab-Asia/edc_training_nov_2026/blob/main/04_hydro_model.ipynb) | A cascade of hydro plants with reservoirs, inflows and rule curves, modelled hour by hour for a year. |
+| 4a | [04a_hydro_scenarios.ipynb](04a_hydro_scenarios.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EnergyLab-Asia/edc_training_nov_2026/blob/main/04a_hydro_scenarios.ipynb) | Add-on to exercise 4: solve the hydro system for a dry, a normal and a wet year at once with scenarios, and build the plants that suit all three. |
 | 5 | [05_pypsa_kh_model.md](05_pypsa_kh_model.md) | | Download and run the PyPSA-KH model of Cambodia's power system. |
 
 ## Getting the files
@@ -43,6 +44,7 @@ These hands-on JupyterLab notebooks teach power system modelling with [PyPSA](ht
 | 4 | [exercise_4_hydro_system_inputs.xlsx](https://github.com/EnergyLab-Asia/edc_training_nov_2026/raw/main/data/exercise_4_hydro_system_inputs.xlsx) |
 | 4 | [exercise_4_network.xlsx](https://github.com/EnergyLab-Asia/edc_training_nov_2026/raw/main/data/exercise_4_network.xlsx) |
 | 4 | [exercise_4_diagram.html](https://github.com/EnergyLab-Asia/edc_training_nov_2026/raw/main/data/exercise_4_diagram.html) |
+| 4a | [exercise_4a_network_normal_year.xlsx](https://github.com/EnergyLab-Asia/edc_training_nov_2026/raw/main/data/exercise_4a_network_normal_year.xlsx) (and the exercise 4 inputs file) |
 
 ## Setting up
 
@@ -79,14 +81,15 @@ The notebooks use the free [HiGHS](https://highs.dev) solver (`solver_name='high
 
 ```
 edc_training_nov_2026/
-├── 00_preparation.ipynb … 04_hydro_model.ipynb   course notebooks
+├── 00_preparation.ipynb … 04a_hydro_scenarios.ipynb   course notebooks
 ├── 05_pypsa_kh_model.md                          exercise 5: PyPSA-KH model download
 ├── data/                                         input files used by the notebooks
 │   ├── blank_network.xlsx                        PyPSA Excel template (exercise 3)
 │   ├── exercise_3_excel_io_data.xlsx             data for exercise 3
 │   ├── exercise_4_hydro_system_inputs.xlsx       data for exercise 4
 │   ├── exercise_4_network.xlsx                   model file for exercise 4
-│   └── exercise_4_diagram.html                   system diagram for exercise 4
+│   ├── exercise_4_diagram.html                   system diagram for exercise 4
+│   └── exercise_4a_network_normal_year.xlsx      normal-year network for exercise 4a
 ├── outputs/                                      created when you run a notebook (not in Git)
 ├── logos/
 ├── environment.yml / requirements.txt            software to install
