@@ -28,7 +28,7 @@ These hands-on JupyterLab notebooks teach power system modelling with [PyPSA](ht
 | 3 | [03_using_the_excel_io.ipynb](03_using_the_excel_io.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EnergyLab-Asia/edc_training_nov_2026/blob/main/03_using_the_excel_io.ipynb) | Build a model in the course Excel template, then load, solve and export it. |
 | 4 | [04_hydro_model.ipynb](04_hydro_model.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EnergyLab-Asia/edc_training_nov_2026/blob/main/04_hydro_model.ipynb) | A cascade of hydro plants with reservoirs, inflows and rule curves, modelled hour by hour for a year. |
 | 4a | [04a_hydro_scenarios.ipynb](04a_hydro_scenarios.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EnergyLab-Asia/edc_training_nov_2026/blob/main/04a_hydro_scenarios.ipynb) | Add-on to exercise 4: solve the hydro system for a dry, a normal and a wet year at once with scenarios, and build the plants that suit all three. |
-| 5 | [05_pypsa_kh_model.md](05_pypsa_kh_model.md) | | Download and run the PyPSA-KH model of Cambodia's power system. |
+| 5 | [05_pypsa_kh_model.md](05_pypsa_kh_model.md) | | Review the input data and the baseline results of the PyPSA-KH model of Cambodia's power system. |
 
 ## Getting the files
 
@@ -82,7 +82,7 @@ The notebooks use the free [HiGHS](https://highs.dev) solver (`solver_name='high
 ```
 edc_training_nov_2026/
 ├── 00_preparation.ipynb … 04a_hydro_scenarios.ipynb   course notebooks
-├── 05_pypsa_kh_model.md                          exercise 5: PyPSA-KH model download
+├── 05_pypsa_kh_model.md                          exercise 5: PyPSA-KH model review
 ├── data/                                         input files used by the notebooks
 │   ├── blank_network.xlsx                        PyPSA Excel template (exercise 3)
 │   ├── exercise_3_excel_io_data.xlsx             data for exercise 3
